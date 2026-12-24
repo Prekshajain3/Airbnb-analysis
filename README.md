@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ### Airbnb Listings EDA Project: New York 2024  
 
 ---
@@ -139,3 +140,6 @@ For any queries, feel free to reach out at:
 - **LinkedIn**: [Your LinkedIn](https://linkedin.com/in/your-profile)  
 
 ---
+=======
+# Airbnb-analysis
+>>>>>>> bdfebc7c91f051a8d72df600467f4dde7105338e
